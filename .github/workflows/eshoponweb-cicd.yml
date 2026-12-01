@@ -8,7 +8,7 @@ env:
   RESOURCE-GROUP: rg-eshoponweb-AH
   LOCATION: eastus
   TEMPLATE-FILE: infra/webapp.bicep
-  SUBSCRIPTION-ID: /subscriptions/04a3153d-21ce-466e-9898-f988817b8aba
+  SUBSCRIPTION-ID: 04a3153d-21ce-466e-9898-f988817b8aba
   WEBAPP-NAME: eshoponweb-webapp-AH
 
 jobs:
